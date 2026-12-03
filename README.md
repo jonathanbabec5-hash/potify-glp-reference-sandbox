@@ -10,6 +10,14 @@
 
 [Complete repository directory tree](docs/DIRECTORY.md)
 
+## Which version should I open?
+
+| Date | Source and scope |
+| --- | --- |
+| July 18, 2026 | The [earlier source archive in PR #2](https://github.com/jonathanbabec5-hash/potify-glp-reference-sandbox/pull/2) was awaiting merge when this timeline was checked on December 3. |
+| July 20, 2026 | This repository’s default branch carries **v0.1.1**. Its [$42.50 fixture](test/core.test.mjs) repeats a request with the same idempotency key and expects the original request ID. |
+| July 22, 2026 | The continuation handoff retained v0.1.1 for historical reference. For the recovered counter and its current walkthrough, open the [merchant sandbox](https://github.com/jonathanbabec5-hash/potify-glp-merchant-sandbox). |
+
 ## A July checkout you can still put under a microscope
 
 Keeping an old experiment intact lets a new maintainer ask a better question than ‘does this look current?’ They can ask exactly what the July team meant by an intent, a register and a receipt, then decide which assumptions still hold.
